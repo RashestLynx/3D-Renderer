@@ -23,11 +23,16 @@ No install: double-click it. Windows SmartScreen may warn about an unsigned app 
 
 ## Get started
 
+Open a model in any of these ways:
 
-- double-click `modelview.exe` and **drag a model onto the window**, or press **O** to browse, or
-- drag a `.glb` **onto `modelview.exe`** itself, or right-click a `.glb` → *Open with* → `modelview.exe`.
+- Double-click `modelview.exe` and **drag a model onto the window**, or press **O** to browse.
+- Drag a `.glb` **onto `modelview.exe`** itself.
+- Right-click a `.glb` → *Open with* → `modelview.exe`.
 
-Try `examples/khronos/CarConcept.glb`, `examples/khronos/ToyCar.glb` or `examples/demo.glb`.
+No model at hand? Download one of these:
+[CarConcept.glb](https://github.com/RashestLynx/3D-Renderer/raw/main/examples/khronos/CarConcept.glb) ·
+[ToyCar.glb](https://github.com/RashestLynx/3D-Renderer/raw/main/examples/khronos/ToyCar.glb) ·
+[demo.glb](https://github.com/RashestLynx/3D-Renderer/raw/main/examples/demo.glb)
 
 ## Controls
 
